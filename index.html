@@ -1,0 +1,1084 @@
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<div>
+<style>
+
+
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+        @keyframes loadingAnim {
+
+            0%,
+            99% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }
+
+
+        .sticky-header {
+            animation-name: loadingAnim !important;
+            animation-duration: 0s !important;
+            animation-iteration-count: 1 !important;
+            animation-fill-mode: forwards !important;
+
+            height: 72px !important;
+            z-index: 999 !important;
+            display: flex !important;
+            justify-content: space-evenly !important;
+            width: 100% !important;
+            overflow:hidden !important;
+            position: relative !important;
+            background: black !important;
+        }
+
+
+        .bkg-anim:not([style="all: revert"])  {
+
+            width: 100% !important;
+            height: 100% !important;
+            position: absolute !important;
+            top: 0 !important;
+            opacity: 1 !important;
+         background: url("assets/bouuu.svg");
+         background-size: cover !important;
+            background-position: center !important;
+            mask-image: radial-gradient(circle, transparent 0%, transparent 10%, black 10%, black 100%) !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+            left: 0 !important;
+            right: 0 !important;
+            z-index: -1 !important;
+            animation-direction: alternate !important;
+            animation-iteration-count: infinite !important;
+        }
+
+
+
+
+        /* Masks overlay and selectively reveal the bg by using mask */
+        .mask:not([style="all: revert"])  {
+            position: absolute!important;
+            top: 50%!important;
+            width: 50px!important;
+            height: 72px!important;
+            transform: translateY(-50%);
+            z-index: 2!important;
+            mask-image: linear-gradient(black 0 100%, transparent 100%)!important;
+
+
+            /* Create a window into the pseudo background */
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        /* Each mask shows background in its narrow region */
+        .mask::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: radial-gradient(circle, gold 1px, transparent 1px);
+            background-size: 5px 5px;
+            left: -50%;
+            opacity: 0.8;
+        }
+
+        /* LEFT mask */
+        .left-mask:not([style="all: revert"]) {
+            display: none !important;
+            left: 56%;
+            animation: moveLeft 5s infinite ease-in-out;
+            filter: blur(x2px);
+        }
+
+        .left-mask::before:not([style="all: revert"]) {
+            /* same background alignment */
+        }
+
+        /* RIGHT mask */
+        .right-mask:not([style="all: revert"])  {
+            display: none !important;
+            left: 37%;
+            animation: moveRight 5s infinite ease-in-out;
+            filter: blur(x2px);
+        }
+        .right-mask::before:not([style="all: revert"])  {
+            /* same background alignment */
+        }
+
+        /* Animations: move and fade in/out */
+        @keyframes moveLeft {
+            0% {
+                transform: translate(-10px, -50%);
+                opacity: 0;
+            }
+            25% {
+                opacity: 1;
+            }
+            50% {
+                transform: translate(-50vw, -50%);
+                opacity: 0;
+            }
+            100% {
+                transform: translate(-10px, -50%);
+                opacity: 0;
+            }
+        }
+
+        @keyframes moveRight {
+            0% {
+                transform: translate(10px, -50%);
+                opacity: 0;
+            }
+            25% {
+                opacity: 1;
+            }
+            50% {
+                transform: translate(50vw, -50%);
+                opacity: 0;
+            }
+            100% {
+                transform: translate(10px, -50%);
+                opacity: 0;
+            }
+        }
+
+
+        .star{
+            max-width: 1600px !important;
+            height: 72px !important;
+        
+            background-image: url("assets/star.svg");
+            background-repeat: no-repeat !important;
+            background-size: cover !important;
+            background-position: center !important;
+            width: 100% !important;
+            position: absolute !important;
+            opacity: 0.3 !important;
+            z-index: 1 !important;
+        }
+
+
+        .img1 {
+            height: 72px !important;
+            display: flex !important;
+            z-index: 1 !important;
+            opacity: 0;
+            animation: Anim-img1 1s linear 1 normal forwards !important;
+        }
+
+
+        @keyframes Anim-img1{
+            0% {
+                opacity: 0;
+                transform: translateY(100px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+
+        .img2 {
+            height: 120px !important;
+            margin-top: 40px !important;
+            display: flex !important;
+            z-index: 1 !important;
+            opacity: 1;
+            animation: Anim-img1 1s linear 1 normal forwards !important;
+
+        }
+
+
+
+         @keyframes Anim_img2{
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            10%,
+            30%,
+            50%,
+            70% {
+                transform: translateY(24px);
+            }
+
+            20%,
+            40%,
+            60% {
+                transform: translateY(-25px);
+            }
+
+            80% {
+                transform: translateY(-20px);
+            }
+
+            90% {
+                transform: translateY(15px);
+            }
+        }
+
+
+
+
+        @keyframes Anim-inner-right {
+            0% {
+                opacity: 0;
+                transform: translateY(100px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes border-pulse
+
+        {
+
+            30% {
+                box-shadow: 0 0 0 0 rgb(255, 97, 0);
+            }
+
+            35% {
+                box-shadow: 0 0 0 10px rgba(88, 120, 243, 0);
+            }
+
+            45% {
+                box-shadow: 0 0 0 0 rgb(255, 97, 0);
+            }
+
+            50% {
+                box-shadow: 0 0 0 10px rgba(88, 120, 243, 0);
+            }
+
+        }
+
+
+
+
+        .outer_wrap {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: space-around !important;
+            width: 100% !important;
+        }
+
+        .inside_wrap {
+            display: flex !important;
+            align-items: center !important;
+            gap: 40px !important;
+            justify-content: center !important;
+            /* justify-content: space-between !important; */
+            height: 72px !important;
+            width:100% !important;
+            max-width: 1600px !important;
+            z-index: 3 !important;
+        }
+
+
+        .sticky-header .text-wrap {
+            display: flex !important;
+            justify-content: center !important;
+            align-self: center !important;
+            gap: 10px !important;
+            width: 100% !important;
+            height: 72px !important;
+            position: relative !important;
+            align-items: center !important;
+
+        }
+
+
+        .logo_desk {
+            height: 50px !important;
+            opacity: 0;
+            z-index: 2 !important;
+            animation: logoAnim 1s ease 1 normal forwards !important;
+
+        }
+
+        .logo_mob {
+            display: none !important;
+        }
+
+        @keyframes logoAnim {
+            0% {
+                opacity: 0;
+                transform: scale(0);
+            }
+
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+
+
+
+        .sticky-header .text1 {
+            font-size: clamp(20px, 2vw, 30px) !important;
+            background: linear-gradient(180deg, rgb(236, 210, 151) 0%, rgb(255, 217, 118) 50%) !important;
+            -webkit-background-clip: text !important;
+            -webkit-text-fill-color: transparent !important;
+            text-align: center !important;
+            line-height: 1 !important;
+            font-family: 'Poppins', sans-serif!important;
+            font-weight:700 !important;
+            letter-spacing: 1px !important;
+            text-decoration: none !important;
+            animation: textInOut1 10s ease reverse forwards infinite !important;
+            text-transform: uppercase !important;
+            /* opacity: 1; */
+            z-index: 3 !important;
+            filter: drop-shadow(1px 1px 1px rgba(0, 0, 0, 0.8)); /* shadow behind gradient */
+
+
+
+
+            opacity: 0;
+            position: absolute !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+            left: 0 !important;
+            right: 0 !important;
+        }
+
+
+        @keyframes text1Anim {
+            0%
+            {
+                opacity: 0;
+                transform: scale(0)
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1)
+            }
+        }
+
+        .sticky-header .text2 {
+            font-size: clamp(20px, 2vw, 30px) !important;
+            background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(255, 217, 118) 50%) !important;
+            -webkit-background-clip: text !important;
+            -webkit-text-fill-color: transparent !important;
+            padding: 7px 0 !important;
+            text-align: center !important;
+            line-height: 1 !important;
+            font-family: 'Poppins', sans-serif!important;
+            /* font-family: 'Pixelify Sans', sans-serif!important; */
+            font-weight:700 !important;
+            text-decoration: none !important;
+            text-transform: uppercase !important;
+            animation: textInOut2 10s ease reverse forwards infinite !important;
+            /* opacity: 1; */
+            z-index: 3 !important;
+            filter: drop-shadow(1px 1px 1px rgba(0, 0, 0, 0.8)); /* shadow behind gradient */
+
+
+
+
+            opacity: 0;
+            position: absolute !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+            left: 0 !important;
+            right: 0 !important;
+
+        }
+
+
+        .sticky-header .text3 {
+            font-size: clamp(20px, 2vw, 30px) !important;
+            color: #fff !important;
+            text-align: center !important;
+            line-height: 1 !important;
+            font-family: 'Poppins', sans-serif!important;
+            /* font-family: 'Pixelify Sans', sans-serif!important; */
+            font-weight:700 !important;
+            text-decoration: none !important;
+            text-transform: uppercase !important;
+            animation: textInOut3 10s ease reverse forwards infinite !important;
+            /* opacity: 1; */
+            z-index: 3 !important;
+            filter: drop-shadow(1px 1px 1px rgba(0, 0, 0, 0.8)); /* shadow behind gradient */
+
+
+
+            opacity: 0;
+            position: absolute !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+            left: 0 !important;
+            right: 0 !important;
+
+        }
+
+        .highlight {
+            background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(255, 217, 118) 50%) !important;
+            -webkit-background-clip: text !important;
+            -webkit-text-fill-color: transparent !important;
+        }
+
+
+
+        /* Element 1: Fade in for 1s, hold for 3s, fade out for 1s */
+        @keyframes textInOut1 {
+            0% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            4.2% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            28.8%  {
+                opacity: 1;
+                transform: scale(1);
+            }
+            33.3% {
+                opacity: 0;
+                transform: scale(0);
+            }
+        }
+
+        /* Element 2: Fade in for 1s after Element 1, hold for 4s, fade out for 1s */
+        @keyframes textInOut2 {
+            0% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            33.3% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            37.2% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            61.8% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            66.6% {
+                opacity: 0;
+                transform: scale(0);
+            }
+        }
+
+        /* Element 3: Fade in for 1s after Element 2, hold for 3s, fade out for 1s */
+        @keyframes textInOut3 {
+            0% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            66.6% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            70.2% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            95.8% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            100% {
+                opacity: 0;
+                transform: scale(0);
+            }
+        }
+
+
+
+        .sticky-header .sticky-button {
+            display: flex !important;
+            width: 100% !important;
+            max-width: 160px !important;
+            justify-content: center !important;
+        }
+
+
+        .sticky-header .sticky-button a {
+            font-size: clamp(15px, 2vw, 25px) !important;
+            max-width: 200px !important;
+            display: flex !important;
+            justify-content: center !important;
+            border-radius: 20px !important;
+            width: 100% !important;
+            padding: 7px !important;
+            background: linear-gradient(180deg, rgb(253, 239, 79) 8%, rgb(238, 150, 1) 67%)!important;
+            position: relative!important;
+            text-align: center!important;
+            font-family: 'Poppins', sans-serif!important;
+            /* font-family: 'Pixelify Sans', sans-serif!important; */
+            line-height: 1 !important;
+            font-weight: 700!important;
+            color: #000 !important;
+            text-decoration: none !important;
+            animation: buttonPop 1s ease 1 normal forwards, pulse 2s infinite 2s, button_shake 2s linear infinite normal forwards 2s !important;
+            z-index: 10 !important;
+            opacity: 0;
+        }
+
+
+        .sticky-button a:hover {
+            transform: scale(1.1) !important;
+        }
+
+
+
+        @keyframes buttonPop {
+            0% {
+                animation-timing-function: ease-in;
+                opacity: 0;
+                transform: scale(0);
+            }
+
+            38% {
+                animation-timing-function: ease-out;
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            55% {
+                animation-timing-function: ease-in;
+                transform: scale(0.7);
+            }
+
+            72% {
+                animation-timing-function: ease-out;
+                transform: scale(1);
+            }
+
+            81% {
+                animation-timing-function: ease-in;
+                transform: scale(0.84);
+            }
+
+            89% {
+                animation-timing-function: ease-out;
+                transform: scale(1);
+            }
+
+            95% {
+                animation-timing-function: ease-in;
+                transform: scale(0.95);
+            }
+
+            100% {
+                animation-timing-function: ease-out;
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgb(253, 239, 79);
+            }
+            70% {
+                box-shadow: 0 0 0 15px rgba(88, 120, 243, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 55px rgba(88, 120, 243, 0);
+            }
+        }
+
+        @keyframes button_shake {
+            0%,
+            100% {
+                transform: rotate(0deg);
+                transform-origin: 50% 100%;
+            }
+
+            5% {
+                transform: rotate(-2deg);
+            }
+
+            10% {
+                transform: rotate(2deg) scale(1.2);
+
+            }
+
+            15% {
+                transform: rotate(-2deg) scale(1.2);
+            }
+
+            20% {
+                transform: rotate(2deg) scale(1.2);
+            }
+
+            25% {
+                transform: rotate(0deg);
+                transform-origin: 50% 100%;
+            }
+
+
+
+        }
+
+
+
+
+        .sticky-header .ad_text_outer {
+            position: absolute !important;
+            left:2px !important;
+            top:2px !important;
+        }
+
+        .ad_text {
+            color: #afacac !important;
+            font-size:12px !important;
+            font-family: Arial, Helvetica, sans-serif !important;
+        }
+
+        .sticky-header .sticky-close {
+            position: absolute !important;
+            right:2px !important;
+            top:2px !important;
+            z-index: 999 !important;
+            background: #282d31c3 !important;
+        }
+
+
+        .sticky-header .sticky-close .close-link {
+            background: url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI2LjMuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAzMCAzMCIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgMzAgMzA7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojRkZGRkZGO30KPC9zdHlsZT4KPHBhdGggY2xhc3M9InN0MCIgZD0iTTcsNEM2LjcsNCw2LjUsNC4xLDYuMyw0LjNsLTIsMmMtMC40LDAuNC0wLjQsMSwwLDEuNGw3LjMsNy4zbC03LjMsNy4zYy0wLjQsMC40LTAuNCwxLDAsMS40bDIsMgoJYzAuNCwwLjQsMSwwLjQsMS40LDBsNy4zLTcuM2w3LjMsNy4zYzAuNCwwLjQsMSwwLjQsMS40LDBsMi0yYzAuNC0wLjQsMC40LTEsMC0xLjRMMTguNCwxNWw3LjMtNy4zYzAuNC0wLjQsMC40LTEsMC0xLjRsLTItMgoJYy0wLjQtMC40LTEtMC40LTEuNCwwTDE1LDExLjZMNy43LDQuM0M3LjUsNC4xLDcuMyw0LDcsNHoiLz4KPC9zdmc+Cg==") !important;
+            width: 16px !important;
+            height: 16px !important;
+            display: block !important;
+            cursor: pointer !important;
+            filter: invert(30%) !important;
+        }
+
+        .invis_btn {
+            width: 100% !important;
+            height: 100% !important;
+            background: transparent !important;
+            position: absolute !important;
+            cursor: pointer !important;
+            z-index: 9 !important;
+        }
+
+        .invis_btn:hover {
+            background: rgba(0, 170, 1, 0.02) !important;
+        }
+
+
+        @media only screen and (max-width: 1585px) {
+            .sticky-header .text1,
+            .sticky-header .text2,
+            .sticky-header .text3 {
+                font-size: clamp(15px, 1.8vw, 25px) !important;
+            }
+
+            .sticky-header .logo_desk {
+                height: 40px !important;
+            }
+
+            .sticky-header .sticky-button a {
+                font-size: clamp(15px, 1.8vw, 18px) !important;
+                padding: 8px 10px !important;
+            }
+
+            .sticky-header .sticky-button {
+                padding: 4px !important;
+            }
+
+            .sticky-header .inside_wrap {
+                gap: 10px !important;
+            }
+
+        }
+
+        @media only screen and (max-width: 1280px) {
+
+
+            .sticky-header .text1,
+            .sticky-header .text2,
+            .sticky-header .text3 {
+                font-size: clamp(15px, 2vw, 25px) !important;
+            }
+        }
+
+
+
+        @media only screen and (max-width: 989px) {
+
+            .logo_desk {
+                display: none !important;
+            }
+
+            .logo_mob {
+                display: flex !important;
+                height: 60px !important;
+                animation: logoAnim 1s 1 ease-in normal forwards !important;
+                justify-content: center !important;
+                opacity: 0;
+                filter: drop-shadow(2px 1px 2px black) !important;
+                z-index: 1 !important;
+            }
+
+
+            .sticky-header .text1,
+            .sticky-header .text2,
+            .sticky-header .text3 {
+                font-size: clamp(24px, 2vw, 30px) !important;
+            }
+
+            .sticky-header .sticky-button a {
+                font-size: clamp(20px, 1.8vw, 23px) !important;
+                padding: 8px 10px !important;
+            }
+
+            .sticky-header .sticky-button {
+                max-width: 180px !important;
+                padding: 4px !important;
+            }
+
+        }
+
+        @media only screen and (max-width: 849px) {
+
+            .sticky-header .sticky-button {
+                max-width: 125px !important;
+            }
+
+        }
+
+        @media only screen and (max-width: 740px) {
+
+            .img1 {
+                display: none !important;
+            }
+
+        }
+
+
+
+        @media only screen and (max-width: 768px) {
+
+
+            .sticky-header .logo_mob {
+                margin-left: 10px !important;
+            }
+
+            .sticky-header .sticky-button {
+                width: auto !important;
+                padding: 0 !important;
+            }
+
+            .sticky-header .sticky-button a {
+                max-width: 100px !important;
+                padding: 10px !important;
+                font-size: clamp(19px, 2vw, 25px) !important;
+            }
+
+            .left-mask:not([style="all: revert"]) {
+                animation: moveLeft 3s infinite ease-in-out !important;
+                left: 41% !important;
+
+            }
+
+            .right-mask:not([style="all: revert"]) {
+                animation: moveRight 3s infinite ease-in-out !important;
+                right: 35% !important;
+            }
+
+        }
+
+
+        @media only screen and (max-width: 710px) {
+
+            .img2 {
+                height: 90px !important;
+                margin-top: 20px !important;
+            }
+
+        }
+
+
+
+        @media only screen and (max-width: 622px) {
+
+            .sticky-header .sticky-button a {
+                font-size: clamp(18px, 2vw, 22px) !important;
+            }
+
+            .sticky-header .text1,
+            .sticky-header .text2,
+            .sticky-header .text3 {
+                font-size: clamp(20px, 2vw, 25px) !important;
+            }
+
+
+        }
+
+        @media only screen and (max-width: 538px) {
+
+            .sticky-header .text1,
+            .sticky-header .text2,
+            .sticky-header .text3 {
+                font-size: clamp(16px, 2vw, 18px) !important;
+                line-height: 1.1 !important;
+            }
+
+            .sticky-header .sticky-button a {
+                font-size: clamp(17px, 2vw, 18px) !important;
+            }
+
+        }
+
+
+
+        @media only screen and (max-width: 485px) {
+
+            .sticky-header .text1,
+            .sticky-header .text2,
+            .sticky-header .text3 {
+                font-size: clamp(19px, 2vw, 21px) !important;
+                line-height: 1.1 !important;
+            }
+
+            .sticky-header .sticky-button a {
+                font-size: clamp(17px, 2vw, 18px) !important;
+                border-radius: 8px !important;
+                margin-right: 5px !important;
+            }
+
+            .img2 {
+               display: none !important;
+            }
+
+            .sticky-header .text1 {
+                position: relative !important;
+            }
+
+        }
+
+        @media only screen and (max-width: 400px) {
+
+            .img2 {
+                right: -70px !important;
+                display: none !important;
+            }
+
+        }
+
+
+        @media only screen and (max-width: 358px) {
+
+            .sticky-header .inside_wrap {
+                gap: 5px !important;
+            }
+
+        }
+
+        @media only screen and (max-width: 370px) {
+
+            .sticky-header .text1,
+            .sticky-header .text2,
+            .sticky-header .text3 {
+                font-size: clamp(17px, 2vw, 18px) !important;
+                line-height: 1.1 !important;
+            }
+
+            .sticky-header .sticky-button a {
+                font-size: clamp(15px, 2vw, 17px) !important;
+                border-radius: 8px !important;
+            }
+
+            .sticky-header .logo_mob {
+                margin-left: 5px !important;
+            }
+
+        }
+
+
+
+
+    </style>
+<div class="sticky-header" style="opacity:0;">
+<div class="bkg-anim"></div>
+<div class="ad_text_outer">
+<span class="ad_text" data-translate="ad">Ad</span>
+</div>
+<div class="outer_wrap">
+<div class="inside_wrap">
+<img alt="LuckyBlock golden lucky cubes" class="img1" src="assets/img1.svg">
+
+
+
+<img class="logo_desk" src="assets/logo_desk.png">
+<img class="logo_mob" src="assets/logo_mob.png">
+<div class="text-wrap">
+<div class="mask left-mask"></div>
+<div class="mask right-mask"></div>
+<div class="star">
+</div>
+
+<!-- desktop size text -->
+<a class="text1" data-translate="text3" href="*" rel="noopener" target="_blank">Instant Withdrawals</a>
+<a class="text2" data-translate="text2" href="*" rel="noopener" target="_blank">High Bet Limits</a>
+<a class="text3" data-translate="text1" href="*" rel="noopener" target="_blank"><span class="highlight">200%</span> up to <span class="highlight">$25,000</span> Crypto VIP Bonus</a>
+</div>
+<div class="sticky-button">
+<a data-translate="ctaText" href="*" rel="noopener" target="_blank">
+                    Play Now
+                </a>
+</div>
+<img alt="Lucky Block roulette table, dice and playing cards" class="img2" src="assets/img2.svg">
+
+</div>
+</div>
+<div class="sticky-close">
+<span class="close-link" data-container-action="close"></span>
+</div>
+</div>
+<div class="clickout-container-translations"><!--
+text1.en =  <span class="highlight">200%</span> up to <span class="highlight">$25,000</span> Crypto VIP Bonus 
+text2.en =  High Bet Limits 
+text3.en =  Instant Withdrawals 
+ctaText.en =  Play Now 
+text1.tr =  <span class="highlight">25,000$</span>'a Kadar <span class="highlight">%200</span> Kripto VIP Bonusu 
+text2.tr =  Yüksek Bahis Limitleri 
+text3.tr =  Anında Para Çekme 
+ctaText.tr =  Şimdi Oyna 
+text1.de =   <span class="highlight">200%</span> bis zu <span class="highlight">$25,000</span> Krypto-VIP-Bonus 
+text2.de =  Hohe Einsatzlimits 
+text3.de =  sofortige Abhebungen 
+ctaText.de =  Jetzt spielen 
+text1.es =  Crypto VIP Bono del <span class="highlight">200%</span> hasta <span class="highlight">$25,000</span> 
+text2.es =  Límites de apuesta altos 
+text3.es =  retiros instantáneos 
+ctaText.es =  Juega ahora 
+text1.fr =  <span class="highlight">200%</span> jusqu'à <span class="highlight">$25,000</span> de bonus Crypto VIP 
+text2.fr =  Limites de mise élevées 
+text3.fr =  retraits instantanés 
+ctaText.fr =  Jouer maintenant 
+text1.it =  Bonus crypto VIP del <span class="highlight">200%</span> fino a <span class="highlight">$25,000</span> 
+text2.it =  Limiti di scommessa alti 
+text3.it =  prelievi istantanei 
+ctaText.it =  Gioca subito 
+text1.nl =  <span class="highlight">200%</span> Crypto VIP Bonus tot <span class="highlight">$25,000</span> 
+text2.nl =  Hoge Goklimieten 
+text3.nl =  Directe Uitbetalingen 
+ctaText.nl =  Koop Nu 
+text1.ko =  크립토 VIP 보너스 <span class="highlight">200%</span> 최대 <span class="highlight">$25,000</span> 
+text2.ko =  높은 베팅 한도 
+text3.ko =  즉각적인 출금 가능 
+ctaText.ko =  지금 플레이하기 
+text1.ja = 最大<span class="highlight">$25,000</span>の<span class="highlight">200%</span>仮想通貨VIPボーナス 
+text2.ja = 高い賭け金限度額 
+text3.ja = 即時出金 
+ctaText.ja = 今すぐ再生 
+text1.id =  Bonus VIP Kripto <span class="highlight">200%</span> hingga <span class="highlight">$25,000</span> 
+text2.id =  Batas Taruhan Tinggi 
+text3.id =  Penarikan Instan 
+ctaText.id =  Main Sekarang 
+text1.zh = <span class="highlight">200%</span>高达<span class="highlight">$25,000</span>的加密货币专属VIP奖金 
+text2.zh = 高投注限制 
+text3.zh = 即时提款 
+ctaText.zh = 现在开始玩 
+text1.ru = Криптовалютный VIP-бонус в <span class="highlight">200%</span> или до <span class="highlight">$25,000</span> 
+text2.ru = Высокие лимиты ставок 
+text3.ru = мгновенный вывод средств 
+ctaText.ru = Играйте сейчас 
+text1.uk = <span class="highlight">200%</span> до <span class="highlight">$25,000</span> Крипто VIP бонус 
+text2.uk = Високи лимити на залози 
+text3.uk = мигновенни тегления 
+ctaText.uk = Грати Зараз 
+text1.ar = مكافأة VIP بنسبة <span class="highlight">200%</span> تصل إلى <span class="highlight">$25,000</span> دولار أمريكي 
+text2.ar = حدود رهان عالية 
+text3.ar = عمليات سحب فورية 
+ctaText.ar = ابدأ اللعب 
+text1.vi = Tiền thưởng VIP tiền điện tử <span class="highlight">200%</span>, tối đa lên tới <span class="highlight">$25,000</span> 
+text2.vi = Giới hạn đặt cược cao 
+text3.vi = rút tiền ngay lập tức 
+ctaText.vi = Chơi Ngay Bây Giờ 
+text1.hu = <span class="highlight">200%</span>-os akár <span class="highlight">$25,000</span>-os Crypto VIP Bónusz 
+text2.hu = Magas fogadási limitek 
+text3.hu = instant kifizetés 
+ctaText.hu = Játssz most 
+text1.pt =  Bônus VIP de Criptomoedas de <span class="highlight">200%</span> até <span class="highlight">$25,000</span> 
+text2.pt = Altos Limites de Aposta 
+text3.pt = Saques Instantâneos 
+ctaText.pt = Jogue agora 
+text1.bg = <span class="highlight">200%</span> до <span class="highlight">$25,000</span> Крипто VIP бонус 
+text2.bg = Високи лимити на залози 
+text3.bg = мигновенни тегления 
+ctaText.bg = Играйте сега 
+text1.el = <span class="highlight">200%</span> έως και <span class="highlight">$25,000</span> Crypto VIP Μπόνους 
+text2.el = Υψηλά στοιχηματικά όρια 
+text3.el = Άμεσες αναλήψεις 
+ctaText.el = Παίξε τώρα 
+text1.ro = Bonus Crypto VIP de <span class="highlight">200%</span> până la <span class="highlight">$25,000</span> 
+text2.ro = Limite prietenoase de pariuri 
+text3.ro = retrageri instantanee 
+ctaText.ro = Joacă Acum! 
+text1.th = <span class="highlight">200%</span> สูงสุดถึง <span class="highlight">$25,000</span> Crypto VIP โบนัส 
+text2.th = วงเงินเดิมพันสูง 
+text3.th = ถอนเงินทันที 
+ctaText.th = เล่นตอนนี้ 
+text1.sl =   <span class="highlight">200%</span> do <span class="highlight">$25,000</span> Kripto VIP Bonusa 
+text2.sl =  Visoke omejitve stav 
+text3.sl =  takojšnje izplačilo 
+ctaText.sl =  Igrajte zdaj 
+text1.sk =  <span class="highlight">200%</span> VIP kryptobonus až do <span class="highlight">$25,000</span> 
+text2.sk =  Vysoké stávkové limity 
+text3.sk =  okamžité výbery 
+ctaText.sk =  Hrať 
+text1.nb =  Opptil <span class="highlight">200%</span> bonus på krypto, inntil <span class="highlight">$25,000</span> for VIP-er 
+text2.nb =  Store innsatsmuligheter 
+text3.nb =  umiddelbare uttak 
+ctaText.nb =  Spill nå  
+text1.sv =  <span class="highlight">200%</span> upp till <span class="highlight">$25,000</span> Crypto VIP Bonus 
+text2.sv =  Höga insatsgränser 
+text3.sv =  Omedelbara uttag 
+ctaText.sv =  Spela nu 
+text1.da =  <span class="highlight">200%</span> op til <span class="highlight">$25,000</span> Crypto VIP Bonus 
+text2.da =  Høje indsatsgrænser 
+text3.da =  straks udbetalinger 
+ctaText.da =  Spil Nu 
+text1.pl =  <span class="highlight">200%</span> do <span class="highlight">$25,000</span> bonusu krypto VIP 
+text2.pl =  Wysokie stawki 
+text3.pl =  natychmiastowe wypłaty 
+ctaText.pl =  Zagraj Teraz 
+text1.cs =  VIP krypto bonus <span class="highlight">200%</span> až do <span class="highlight">$25,000</span> 
+text2.cs =  Vysoké limity na sázky 
+text3.cs =  okamžité výběry 
+ctaText.cs =  Hrát nyní 
+text1.fi =  Crypto VIP Bonus <span class="highlight">200%</span> jopa <span class="highlight">$25,000</span> asti 
+text2.fi =  High Bet limitit 
+text3.fi =  välittömät kotiutukset 
+ctaText.fi =  Pelaa Nyt 
+text1.lt =  <span class="highlight">200%</span> iki <span class="highlight">$25,000</span> Crypto VIP Premija 
+text2.lt =  Aukšti statymų limitai 
+text3.lt =  Momentiniai išmokėjimai 
+ctaText.lt =  Žaisk Dabar 
+text1.et =  <span class="highlight">200%</span> kuni <span class="highlight">$25,000</span> Crypto VIP Boonus 
+text2.et =  Kõrged panustamispiirid 
+text3.et =  Kohesed väljamaksed 
+ctaText.et =  Mängi Nüüd 
+text1.fa =  <span class="highlight">200%</span> تا سقف <span class="highlight">$25,000</span> دلار جایزه وی آی پی ارز دیجیتال 
+text2.fa =  محدودیت‌های بالای شرط‌بندی 
+text3.fa =  برداشت فوری 
+ctaText.fa =  بازی کن
+-->
+
+</div>
+<div class="clickout-container-config" data-position="bottom" data-type="banner"></div>
+</div>

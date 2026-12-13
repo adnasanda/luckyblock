@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240"><style>
+@keyframes a0_f { 0% { fill: #000; } 8% { fill: #000; } 100% { fill: #000; } }
+@keyframes a1_t { 0% { transform: translate(160.2px,115.9px); } 86% { transform: translate(160.2px,115.9px); } 100% { transform: translate(159.5px,117.3px); } }
+@keyframes a1_o { 0% { opacity: 0; } 78% { opacity: 0; } 86% { opacity: 1; } 88% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes a1_s { 0% { stroke: #422f0f; } 86% { stroke: #422f0f; } 100% { stroke: #422f0f; } }
+@keyframes a1_f { 0% { fill: none; } 86% { fill: none; } 100% { fill: none; } }
+@keyframes a1_sw { 0% { stroke-width: 5px; } 86% { stroke-width: 5px; } 100% { stroke-width: 16.7px; } }
+@keyframes a1_rx { 0% { rx: 4px; } 86% { rx: 4px; } 100% { rx: 73px; } }
+@keyframes a1_ry { 0% { ry: 4px; } 86% { ry: 4px; } 100% { ry: 73px; } }
+@keyframes a2_t { 0% { transform: translate(160.2px,115.9px); } 68% { transform: translate(160.2px,115.9px); } 100% { transform: translate(158.6px,119.1px); } }
+@keyframes a2_o { 0% { opacity: 0; } 60% { opacity: 0; } 68% { opacity: 1; } 70% { opacity: 1; } 96% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a2_s { 0% { stroke: #422f0f; } 68% { stroke: #422f0f; } 98% { stroke: #422f0f; } 100% { stroke: #422f0f; } }
+@keyframes a2_f { 0% { fill: none; } 68% { fill: none; } 98% { fill: none; } 100% { fill: none; } }
+@keyframes a2_sw { 0% { stroke-width: 5px; } 68% { stroke-width: 5px; } 98% { stroke-width: 30px; } 100% { stroke-width: 34px; } }
+@keyframes a2_rx { 0% { rx: 4px; } 68% { rx: 4px; } 100% { rx: 161.6px; } }
+@keyframes a2_ry { 0% { ry: 4px; } 68% { ry: 4px; } 100% { ry: 161.6px; } }
+@keyframes a3_t { 0% { transform: translate(160.2px,115.9px); } 55.72% { transform: translate(160.2px,115.9px); } 94% { transform: translate(158.2px,119.9px); } 100% { transform: translate(158.2px,119.9px); } }
+@keyframes a3_o { 0% { opacity: 0; } 50% { opacity: 0; } 55.72% { opacity: 1; } 57.64% { opacity: 1; } 92% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a3_s { 0% { stroke: #422f0f; } 55.72% { stroke: #422f0f; } 84.42% { stroke: #422f0f; } 100% { stroke: #422f0f; } }
+@keyframes a3_f { 0% { fill: none; } 55.72% { fill: none; } 84.42% { fill: none; } 100% { fill: none; } }
+@keyframes a3_sw { 0% { stroke-width: 5px; } 55.72% { stroke-width: 5px; } 84.42% { stroke-width: 30px; } 94% { stroke-width: 50px; } 100% { stroke-width: 50px; } }
+@keyframes a3_rx { 0% { rx: 4px; } 55.72% { rx: 4px; } 94% { rx: 201px; } 100% { rx: 201px; } }
+@keyframes a3_ry { 0% { ry: 4px; } 55.72% { ry: 4px; } 94% { ry: 201px; } 100% { ry: 201px; } }
+@keyframes a4_t { 0% { transform: translate(160.2px,115.9px); } 44% { transform: translate(158.2px,119.9px); } 100% { transform: translate(158.2px,119.9px); } }
+@keyframes a4_o { 0% { opacity: 1; } 38% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a4_s { 0% { stroke: #422f0f; } 33% { stroke: #422f0f; } 100% { stroke: #422f0f; } }
+@keyframes a4_f { 0% { fill: none; } 33% { fill: none; } 100% { fill: none; } }
+@keyframes a4_sw { 0% { stroke-width: 5px; } 20% { stroke-width: 20px; } 33% { stroke-width: 50px; } 34% { stroke-width: 30px; } 44% { stroke-width: 50px; } 100% { stroke-width: 50px; } }
+@keyframes a4_rx { 0% { rx: 4px; } 44% { rx: 201px; } 100% { rx: 201px; } }
+@keyframes a4_ry { 0% { ry: 4px; } 44% { ry: 201px; } 100% { ry: 201px; } }
+@keyframes a5_t { 0% { transform: translate(160.2px,115.9px); } 10% { transform: translate(160.2px,115.9px); } 50% { transform: translate(158.2px,119.9px); } 100% { transform: translate(158.2px,119.9px); } }
+@keyframes a5_o { 0% { opacity: 0; } 10% { opacity: 1; } 44% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a5_s { 0% { stroke: #422f0f; } 10% { stroke: #422f0f; } 40% { stroke: #422f0f; } 100% { stroke: #422f0f; } }
+@keyframes a5_f { 0% { fill: none; } 10% { fill: none; } 40% { fill: none; } 100% { fill: none; } }
+@keyframes a5_sw { 0% { stroke-width: 5px; } 10% { stroke-width: 5px; } 40% { stroke-width: 30px; } 50% { stroke-width: 50px; } 100% { stroke-width: 50px; } }
+@keyframes a5_rx { 0% { rx: 4px; } 10% { rx: 4px; } 50% { rx: 201px; } 100% { rx: 201px; } }
+@keyframes a5_ry { 0% { ry: 4px; } 10% { ry: 4px; } 50% { ry: 201px; } 100% { ry: 201px; } }
+@keyframes a6_t { 0% { transform: translate(160.2px,115.9px); } 30% { transform: translate(160.2px,115.9px); } 70% { transform: translate(158.2px,119.9px); } 100% { transform: translate(158.2px,119.9px); } }
+@keyframes a6_o { 0% { opacity: 0; } 22% { opacity: 0; } 30% { opacity: 1; } 32% { opacity: 1; } 58% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a6_s { 0% { stroke: #422f0f; } 30% { stroke: #422f0f; } 60% { stroke: #422f0f; } 100% { stroke: #422f0f; } }
+@keyframes a6_f { 0% { fill: none; } 30% { fill: none; } 60% { fill: none; } 100% { fill: none; } }
+@keyframes a6_sw { 0% { stroke-width: 5px; } 30% { stroke-width: 5px; } 60% { stroke-width: 30px; } 70% { stroke-width: 50px; } 100% { stroke-width: 50px; } }
+@keyframes a6_rx { 0% { rx: 4px; } 30% { rx: 4px; } 70% { rx: 201px; } 100% { rx: 201px; } }
+@keyframes a6_ry { 0% { ry: 4px; } 30% { ry: 4px; } 70% { ry: 201px; } 100% { ry: 201px; } }
+@keyframes a7_t { 0% { transform: translate(160.2px,115.9px); } 42% { transform: translate(160.2px,115.9px); } 82% { transform: translate(158.2px,119.9px); } 100% { transform: translate(158.2px,119.9px); } }
+@keyframes a7_o { 0% { opacity: 0; } 34% { opacity: 0; } 42% { opacity: 1; } 44% { opacity: 1; } 84% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a7_s { 0% { stroke: #422f0f; } 42% { stroke: #422f0f; } 72% { stroke: #422f0f; } 100% { stroke: #422f0f; } }
+@keyframes a7_f { 0% { fill: none; } 42% { fill: none; } 72% { fill: none; } 100% { fill: none; } }
+@keyframes a7_sw { 0% { stroke-width: 5px; } 42% { stroke-width: 5px; } 72% { stroke-width: 30px; } 82% { stroke-width: 50px; } 100% { stroke-width: 50px; } }
+@keyframes a7_rx { 0% { rx: 4px; } 42% { rx: 4px; } 82% { rx: 201px; } 100% { rx: 201px; } }
+@keyframes a7_ry { 0% { ry: 4px; } 42% { ry: 4px; } 82% { ry: 201px; } 100% { ry: 201px; } }
+</style><rect width="340" height="259" fill="#000" transform="translate(-10,-10)" style="animation: 5s linear infinite both a0_f;"/><ellipse rx="4" ry="4" fill="none" stroke="#422f0f" stroke-width="5" opacity="0" transform="translate(160.2,115.9)" style="animation: 5s linear infinite both a1_t, 5s linear infinite both a1_o, 5s linear infinite both a1_s, 5s linear infinite both a1_f, 5s linear infinite both a1_sw, 5s linear infinite both a1_rx, 5s linear infinite both a1_ry;"/><ellipse rx="4" ry="4" fill="none" stroke="#422f0f" stroke-width="5" opacity="0" transform="translate(160.2,115.9)" style="animation: 5s linear infinite both a2_t, 5s linear infinite both a2_o, 5s linear infinite both a2_s, 5s linear infinite both a2_f, 5s linear infinite both a2_sw, 5s linear infinite both a2_rx, 5s linear infinite both a2_ry;"/><ellipse rx="4" ry="4" fill="none" stroke="#422f0f" stroke-width="5" opacity="0" transform="translate(160.2,115.9)" style="animation: 5s linear infinite both a3_t, 5s linear infinite both a3_o, 5s linear infinite both a3_s, 5s linear infinite both a3_f, 5s linear infinite both a3_sw, 5s linear infinite both a3_rx, 5s linear infinite both a3_ry;"/><ellipse rx="4" ry="4" fill="none" stroke="#422f0f" stroke-width="5" opacity="1" transform="translate(160.2,115.9)" style="animation: 5s linear infinite both a4_t, 5s linear infinite both a4_o, 5s linear infinite both a4_s, 5s linear infinite both a4_f, 5s linear infinite both a4_sw, 5s linear infinite both a4_rx, 5s linear infinite both a4_ry;"/><ellipse rx="4" ry="4" fill="none" stroke="#422f0f" stroke-width="5" opacity="0" transform="translate(160.2,115.9)" style="animation: 5s linear infinite both a5_t, 5s linear infinite both a5_o, 5s linear infinite both a5_s, 5s linear infinite both a5_f, 5s linear infinite both a5_sw, 5s linear infinite both a5_rx, 5s linear infinite both a5_ry;"/><ellipse rx="4" ry="4" fill="none" stroke="#422f0f" stroke-width="5" opacity="0" transform="translate(160.2,115.9)" style="animation: 5s linear infinite both a6_t, 5s linear infinite both a6_o, 5s linear infinite both a6_s, 5s linear infinite both a6_f, 5s linear infinite both a6_sw, 5s linear infinite both a6_rx, 5s linear infinite both a6_ry;"/><ellipse rx="4" ry="4" fill="none" stroke="#422f0f" stroke-width="5" opacity="0" transform="translate(160.2,115.9)" style="animation: 5s linear infinite both a7_t, 5s linear infinite both a7_o, 5s linear infinite both a7_s, 5s linear infinite both a7_f, 5s linear infinite both a7_sw, 5s linear infinite both a7_rx, 5s linear infinite both a7_ry;"/></svg>
